@@ -399,6 +399,79 @@
   @media (max-width: 1100px) and (min-width: 761px) { .gnav > ul { gap: 16px; } .gnav > ul > li > a { font-size: .84rem; } }
   @media (max-width: 900px) { .teacher-grid { grid-template-columns: 1fr 1fr; } }
   @media (max-width: 520px) { .teacher-grid { grid-template-columns: 1fr; } }
+
+  /* ===== スマホ表示の調整 ===== */
+  @media (max-width: 600px) {
+    /* 余白を詰めて読みやすく */
+    section { padding: 56px 0; }
+    .sec-title { margin-bottom: 32px; }
+    .sub-head { margin-top: 48px; }
+
+    /* ヒーロー：ボタンを同じ幅で縦に並べる */
+    .hero-split { padding: 36px 0 44px; }
+    .hero-grid { gap: 28px; }
+    .hero-text .copy { font-size: 1.15rem; margin-bottom: 16px; }
+    .hero-text .btns { margin-top: 24px; flex-direction: column; gap: 10px; }
+    .hero-text .btns .btn { text-align: center; padding: 12px 20px; }
+
+    /* クイックリンク：写真を上・文章を下にして文字の窮屈さを解消 */
+    .quick { padding-top: 48px; }
+    .quick-grid { gap: 16px; }
+    .qcard { flex-direction: column; }
+    .qimg { width: 100%; aspect-ratio: 2/1; }
+    .qbody { padding: 16px 18px 18px; }
+    .qbody p { margin: 4px 0 10px; }
+
+    /* お知らせタブ：3つを画面幅に収める */
+    .news-sec { padding-top: 56px; }
+    .tabs { overflow: visible; }
+    .tab { flex: 1; padding: 10px 4px; font-size: .8rem; margin-right: 3px; text-align: center; }
+    .tab:last-child { margin-right: 0; }
+    .news-list li { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; padding: 16px 4px; }
+    .news-list .ntitle { width: 100%; }
+
+    /* 長い文章は左揃え＋行を詰めて折り返す（文節改行だと短い行ができるため） */
+    .lead, .sub-lead { text-align: left; }
+    .lead, .sub-lead, .about-box p, .about-box li, .org p, .acc-body p, .acc-body li, .qbody p, .contact p, .point p {
+      word-break: normal !important; text-wrap: pretty;
+    }
+    .lead { margin-bottom: 32px; }
+
+    /* カード類の内側余白 */
+    .point { padding: 22px 20px; }
+    .programs { gap: 16px; }
+    .about-grid { margin-top: 40px; gap: 14px; }
+    .about-box { padding: 20px 18px; }
+    .org { padding: 22px 20px; }
+    .archive-head { padding: 20px 18px; }
+    .archive-head .actions { width: 100%; flex-direction: column; gap: 8px; }
+    .archive-head .actions .btn { text-align: center; }
+
+    /* スケジュール */
+    .tl-card { padding: 14px 16px; }
+    .doc-btn { text-align: left; }
+
+    /* 活動写真のアコーディオン */
+    .acc summary { padding: 16px 48px 16px 16px; }
+    .acc summary::after { right: 16px; }
+    .acc-body { padding: 4px 16px 20px; }
+    .acc-body table { display: block; overflow-x: auto; }
+
+    /* 先生紹介：写真を小さく横並びに */
+    .teacher-grid { gap: 12px; }
+    .teacher-card { display: grid; grid-template-columns: 96px 1fr; align-items: stretch; }
+    .t-photo { aspect-ratio: auto; min-height: 120px; font-size: .75rem; }
+    .t-body { padding: 14px 16px; }
+    .t-name { font-size: 1.05rem; margin-top: 4px; }
+    .t-text { margin-top: 4px; }
+
+    /* お問い合わせ */
+    .contact p { text-align: left; }
+
+    /* メニュー：サブ項目のインデントと間隔を詰める */
+    .gnav .sub, .gnav li:hover > .sub { padding: 0 0 6px 14px; }
+    .gnav .sub a { padding: 7px 0; font-size: .88rem; }
+  }
 </style>
 </head>
 <body>
